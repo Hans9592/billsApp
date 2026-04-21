@@ -21,6 +21,10 @@ export const routes: Routes = [
       {
         path: 'incomes',
         component: Income
+      },
+      {
+        path: '**',
+        redirectTo: ''
       }
     ]
   }
