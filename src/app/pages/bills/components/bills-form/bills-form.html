@@ -1,0 +1,43 @@
+<div class="modal-overlay">
+
+  <div class="modal">
+
+    <h3>Nuevo Gasto</h3>
+
+    <form [formGroup]="form">
+
+      <input type="text" formControlName="description" placeholder="Descripción" />
+      <small *ngIf="form.get('description')?.touched && form.get('description')?.invalid">
+        Campo obligatorio
+      </small>
+
+      <input type="number" formControlName="amount" placeholder="Monto" />
+      <small *ngIf="form.get('amount')?.touched && form.get('amount')?.invalid">
+        Debe ser mayor a 0
+      </small>
+
+      <input type="date" formControlName="date" />
+      <small *ngIf="form.get('date')?.touched && form.get('date')?.invalid">
+        Campo obligatorio
+      </small>
+
+      <select formControlName="category">
+        <option value="">Selecciona una categoría</option>
+        <option *ngFor="let cat of categories" [value]="cat.value">
+          {{ cat.label }}
+        </option>
+      </select>
+      <small *ngIf="form.get('category')?.touched && form.get('category')?.invalid">
+        Campo obligatorio
+      </small>
+
+    </form>
+
+    <div class="actions">
+      <button class="btn-cancel" (click)="onClose()">Cancelar</button>
+      <button class="btn-save" (click)="onSave()">Guardar</button>
+    </div>
+
+  </div>
+
+</div>

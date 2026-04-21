@@ -1,0 +1,43 @@
+.bills-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+
+  border: 1px solid #717273; 
+  border-radius: 10px;
+
+  overflow: hidden;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.bills-table thead {
+  background-color: #e1e3e7;
+}
+
+.bills-table th {
+  text-align: left;
+  padding: 12px;
+  font-size: 12px;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.bills-table td {
+  padding: 12px;
+  font-size: 13px;
+  color: #111827;
+}
+
+.bills-table tbody tr {
+  border-top: 1px solid #e5e7eb;
+}
+
+.bills-table tbody tr:hover {
+  background-color: #f3f4f6;
+}
+
+
+.bills-table td:last-child {
+  cursor: pointer;
+}

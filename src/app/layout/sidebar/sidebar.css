@@ -1,0 +1,63 @@
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    background-color: #2f3136;
+    color: #e4e6eb;
+    border-right: 1px solid #3a3b3c;
+}
+
+.sidebar-header {
+    height: 55px;
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+    font-size: 14px;
+    font-weight: 600;
+    border-bottom: 1px solid #3a3b3c;
+}
+
+.sidebar-menu {
+    flex: 1;
+    padding: 12px 14px; 
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sidebar-menu .menu-title {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    opacity: 0.5;
+    margin-bottom: 6px;
+}
+
+.sidebar-footer {
+    padding: 14px;
+    border-top: 1px solid #3a3b3c;
+}
+
+.user {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.avatar {
+    width: 28px; 
+    height: 28px;
+    border-radius: 50%;
+    background-color: #4f46e5;
+}
+
+.user-info .name {
+    font-size: 12px;
+    margin: 0;
+}
+
+.user-info .role {
+    font-size: 10px;
+    opacity: 0.6;
+    margin: 0;
+}

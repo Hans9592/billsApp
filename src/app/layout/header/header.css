@@ -1,0 +1,15 @@
+.header {
+  height: 55px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 20px;
+
+  background-color: #2f3136; 
+  border-bottom: 1px solid #3a3b3c;
+
+  font-size: 16px;
+  font-weight: 600;
+  color: #e4e6eb;
+}

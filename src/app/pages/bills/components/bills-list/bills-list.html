@@ -1,0 +1,24 @@
+<table class="bills-table">
+  <thead>
+    <tr>
+      <th>Descripción</th>
+      <th>Monto</th>
+      <th>Fecha</th>
+      <th>Categoría</th>
+      <th>Acciones</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr *ngFor="let bill of bills; let i = index">
+      <td>{{ bill.description }}</td>
+      <td>$ {{ bill.amount | number }}</td>
+      <td>{{ bill.date | date:'dd/MM/yyyy' }}</td>
+      <td>{{ getCategoryLabel(bill.category) }}</td>
+      <td>
+        <span (click)="onEdit(i)">✏️</span>
+        <span (click)="onDelete(i)">🗑️</span>
+      </td>
+    </tr>
+  </tbody>
+</table>

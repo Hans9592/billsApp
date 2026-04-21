@@ -1,0 +1,33 @@
+<div class="bills-container">
+
+  <div class="header">
+    <h2>Listado de Gastos</h2>
+    <button class="btn-create" (click)="openForm()">+ Nuevo Gasto</button>
+  </div>
+
+  <app-bills-list
+    [bills]="bills()"
+    (delete)="openConfirm($event)"
+    (edit)="editBill($event)">
+  </app-bills-list>
+
+  <app-bills-form
+    *ngIf="showForm"
+    [bill]="selectedBill"
+    (close)="closeForm()"
+    (save)="saveBill($event)">
+  </app-bills-form>
+
+  <div class="modal-overlay" *ngIf="showConfirm">
+    <div class="modal">
+      <h3>¿Eliminar gasto?</h3>
+      <p>Esta acción no se puede deshacer.</p>
+
+      <div class="actions">
+        <button class="btn-cancel" (click)="closeConfirm()">Cancelar</button>
+        <button class="btn-delete" (click)="confirmDelete()">Eliminar</button>
+      </div>
+    </div>
+  </div>
+
+</div>

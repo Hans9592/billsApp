@@ -1,0 +1,36 @@
+.layout {
+  display: flex;
+  height: 100vh;
+}
+
+app-sidebar {
+  display: flex;
+  flex-direction: column;
+  width: 220px;
+  justify-content: space-between;
+  background-color: #2f3136;
+  position: relative;
+  z-index: 10;
+  box-shadow: 4px 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+app-header {
+  height: 10vh;
+  background-color: #2f3136;
+}
+
+.main-content {
+  background-color:aliceblue;
+  flex: 1;
+}
+
+app-footer {
+  height: 10vh;
+  background-color: #2f3136;
+}
