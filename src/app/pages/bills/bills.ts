@@ -3,6 +3,7 @@ import { BillsList } from './components/bills-list/bills-list';
 import { BillsForm } from './components/bills-form/bills-form';
 import { NgIf } from '@angular/common';
 import { BillsService, Bill } from '../../services/bills';
+import { CanComponentDeactivate } from '../../guards/can-deactivate.guard';
 
 @Component({
   selector: 'app-bills',
@@ -10,7 +11,7 @@ import { BillsService, Bill } from '../../services/bills';
   templateUrl: './bills.html',
   styleUrl: './bills.css',
 })
-export class Bills {
+export class Bills implements CanComponentDeactivate {
 
   private billsService = inject(BillsService);
 
@@ -26,6 +27,11 @@ export class Bills {
 
   constructor() {
     this.billsService.loadBills();
+  }
+
+  canDeactivate(): boolean {
+    // Si el formulario de edición/creación está abierto, preguntamos antes de salir
+    return !this.showForm;
   }
 
   openForm() {
