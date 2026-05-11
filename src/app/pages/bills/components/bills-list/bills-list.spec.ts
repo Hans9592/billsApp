@@ -19,4 +19,10 @@ describe('BillsList', () => {
   it('should create', () => {
     expect(component).toBeTruthy();
   });
+
+  it('should render table headers', () => {
+    const headers = fixture.nativeElement.querySelectorAll('th');
+    expect(headers.length).toBe(5);
+  });
+
 });

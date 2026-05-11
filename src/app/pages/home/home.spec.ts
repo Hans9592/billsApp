@@ -19,4 +19,11 @@ describe('Home', () => {
   it('should create', () => {
     expect(component).toBeTruthy();
   });
+
+  it('should render welcome title', () => {
+    const title = fixture.nativeElement.querySelector('h1');
+    expect(title).toBeTruthy();
+    expect(title.textContent).toContain('Bienvenido a BillsApp');
+  });
+  
 });

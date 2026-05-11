@@ -19,4 +19,12 @@ describe('BillsForm', () => {
   it('should create', () => {
     expect(component).toBeTruthy();
   });
+
+  it('should render form inputs', () => {
+    const inputs = fixture.nativeElement.querySelectorAll('input');
+    const select = fixture.nativeElement.querySelector('select');
+    expect(inputs.length).toBe(3);
+    expect(select).toBeTruthy();
+  });
+
 });

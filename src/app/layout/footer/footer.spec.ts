@@ -19,4 +19,13 @@ describe('Footer', () => {
   it('should create', () => {
     expect(component).toBeTruthy();
   });
+
+  it('should render footer text', () => {
+    const p = fixture.nativeElement.querySelector('p');
+    expect(p).toBeTruthy();
+    expect(p.textContent).toContain(
+      '© 2026 BILLSAPP - Tu gestor de finanzas personal'
+    );
+  });
+  
 });

@@ -13,10 +13,18 @@ describe('Header', () => {
 
     fixture = TestBed.createComponent(Header);
     component = fixture.componentInstance;
+    component.title = 'Home';
     await fixture.whenStable();
   });
 
   it('should create', () => {
     expect(component).toBeTruthy();
   });
+
+  it('should render title', () => {
+    const title = fixture.nativeElement.querySelector('h1');
+    expect(title).toBeTruthy();
+    expect(title.textContent).toContain('Home');
+  });
+
 });

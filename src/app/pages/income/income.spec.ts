@@ -19,4 +19,11 @@ describe('Income', () => {
   it('should create', () => {
     expect(component).toBeTruthy();
   });
+
+  it('should render income title', () => {
+    const title = fixture.nativeElement.querySelector('h2');
+    expect(title).toBeTruthy();
+    expect(title.textContent).toContain('Gestión de Ingresos');
+  });
+
 });

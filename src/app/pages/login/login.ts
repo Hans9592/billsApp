@@ -38,7 +38,6 @@ export class Login {
         this.isLoading = false;
 
         if (response.success) {
-          this.authService.setLoggedIn();
           this.router.navigate(['/bills']);
         } else {
           this.loginError = true;

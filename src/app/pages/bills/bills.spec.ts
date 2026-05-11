@@ -19,4 +19,11 @@ describe('Bills', () => {
   it('should create', () => {
     expect(component).toBeTruthy();
   });
+
+  it('should render title "Listado de Gastos"', () => {
+    const title = fixture.nativeElement.querySelector('h2');
+    expect(title).toBeTruthy();
+    expect(title.textContent).toContain('Listado de Gastos');
+  });
+
 });
